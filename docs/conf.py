@@ -24,7 +24,7 @@ api_target_substitutions = {
 }
 author = "Common Partial-Wave Analysis"
 autodoc_default_options = {
-    "exclude-members": ", ".join((  # ruff: ignore[static-join-to-f-string]
+    "exclude-members": ", ".join((  # ruff: ignore[unnecessary-str-join]
         "has_content",
         "option_spec",
         "required_arguments",

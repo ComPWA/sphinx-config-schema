@@ -45,7 +45,7 @@ Source = "https://github.com/ComPWA/sphinx-config-schema"
 
 [dependency-groups]
 dev = [
-    "ruff",
+    "ruff>=0.17.7",
     "ty",
     { include-group = "doc" },
     { include-group = "style" },
@@ -323,18 +323,19 @@ ignore = [
     "DOC",
     "PTH",
     "any-type",
-    "if-else-block-instead-of-if-exp",
-    "incorrect-blank-line-before-class",
+    "docstring-section-name-without-colon",
+    "if-else-assignment-to-same-variable",
+    "incorrect-blank-line-before-class-docstring",
     "line-too-long",
     "logging-f-string",
+    "manual-path-read",
+    "manual-path-write",
     "missing-copyright-notice",
-    "missing-dashed-underline-after-section",
-    "missing-section-name-colon",
+    "missing-docstring-section-underline",
     "missing-trailing-comma",
-    "multi-line-summary-second-line",
+    "multiline-docstring-summary-on-first-line",
     "non-empty-init-module",
     "pytest-fixture-incorrect-parentheses-style",
-    "read-whole-file",
     "reimplemented-starmap",
     "single-line-implicit-string-concatenation",
     "suspicious-subprocess-import",
@@ -344,7 +345,6 @@ ignore = [
     "undocumented-public-init",
     "undocumented-public-method",
     "unspecified-encoding",
-    "write-whole-file",
 ]
 task-tags = ["cspell"]
 
@@ -354,15 +354,15 @@ task-tags = ["cspell"]
     "D",
     "T20",
     "assert",
-    "boolean-type-hint-positional-argument",
+    "boolean-annotated-positional-parameter",
     "complex-structure",
     "float-equality-comparison",
     "implicit-namespace-package",
     "import-private-name",
     "magic-value-comparison",
-    "no-self-use",
     "private-member-access",
     "too-many-statements",
+    "unused-self",
 ]
 "docs/*" = [
     "assert",
@@ -403,7 +403,7 @@ key-empty = "off"
 
 [[tool.tombi.schemas]]
 root = "tool.compwa.policy"
-path = "https://raw.githubusercontent.com/ComPWA/policy/0.10.7/compwa-policy.schema.json"
+path = "https://raw.githubusercontent.com/ComPWA/policy/0.10.13/compwa-policy.schema.json"
 include = ["pyproject.toml"]
 
 [tool.ty.rules]

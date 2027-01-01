@@ -71,7 +71,7 @@ _COMMENT_PREFIXES = {"toml": "#", "yaml": "#"}
 """Line comment syntax of the formats that have one, to mark required keys in LaTeX."""
 
 
-class _example_block(nodes.literal_block):  # ruff: ignore[invalid-class-name]
+class _example_block(nodes.literal_block):  # ruff: ignore[non-camel-case-class-name]
     """Literal block of an example, which LaTeX renders as a highlighted code block.
 
     Other builders handle it as the parsed literal that it is otherwise.
